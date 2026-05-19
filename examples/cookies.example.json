@@ -1,0 +1,17 @@
+[
+  {
+    "name": "auth_token",
+    "value": "你的auth_token",
+    "domain": ".x.com"
+  },
+  {
+    "name": "ct0",
+    "value": "你的ct0",
+    "domain": ".x.com"
+  },
+  {
+    "name": "twid",
+    "value": "你的twid",
+    "domain": ".x.com"
+  }
+]

@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "tweet2audio"
+version = "1.0.0"
+description = "将推特/推文转为语音音频MP3"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [
+    {name = "Hermes Agent"},
+]
+keywords = ["twitter", "tts", "audio", "mp3", "edge-tts", "推文转语音"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Multimedia :: Sound/Audio :: Speech",
+    "Topic :: Internet :: WWW/HTTP",
+]
+
+dependencies = [
+    "edge-tts>=6.0",
+    "mutagen>=1.46",
+    "pypinyin>=0.49",
+    "requests>=2.28",
+]
+
+[project.optional-dependencies]
+yaml = ["pyyaml>=6.0"]
+dev = ["pytest>=7.0", "ruff>=0.1.0"]
+
+[project.scripts]
+tweet2audio = "tweet2audio.__main__:main"
+
+[project.urls]
+Homepage = "https://github.com/g3353534517-hue/skill-twt-audio"
+Repository = "https://github.com/g3353534517-hue/skill-twt-audio"
+Issues = "https://github.com/g3353534517-hue/skill-twt-audio/issues"

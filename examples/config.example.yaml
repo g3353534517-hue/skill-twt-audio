@@ -1,0 +1,14 @@
+# tweet2audio 配置示例
+# 复制到 ~/.tweet2audio/config.yaml 并修改
+
+# TTS语音映射
+tts:
+  voices:
+    zh: "zh-CN-XiaoxiaoNeural"    # 晓晓（女声）
+    en: "en-US-JennyNeural"       # Jenny（女声）
+  default_rate: "+20%"             # 语速：+0%=正常，+20%=稍快
+
+# X/Twitter
+twitter:
+  cookie_file: "cookies.json"     # Cookie文件名
+  rate_limit_seconds: 5           # API请求最小间隔（秒）
